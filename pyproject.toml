@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "crossfit-felix-web-chatagent-v4"
+version = "0.1.0"
+description = "Chatbot agent for CrossFit Felix"
+authors = ["Agent <agent@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+google-adk = "^0.1.0"
+pydantic = "^2.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
